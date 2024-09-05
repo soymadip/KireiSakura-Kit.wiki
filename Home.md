@@ -1,1 +1,1 @@
-Welcome to the KireiSakura-Kit wiki!
+# Welcome to the KireiSakura-Kit wiki!
