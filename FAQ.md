@@ -1,5 +1,10 @@
 ## 1. Which shells are Supported?
 
-We officially support `Bash` and `Zsh`. Other POSIX-compliant shells should work but are not officially supported.
+Officially `Bash` and `Zsh` is supported.
 <br>
-However, any fixes will be accepted.
+Other POSIX-compliant shells should work but are not officially supported. However, any fixes will be accepted.
+
+
+## 2. When will stable version be released?
+
+When all planned features for initial release will be completed. See [TODO](./TODO.md)
