@@ -1,4 +1,3 @@
-# Future Plans:
 
 ## For Initial Release:
 
