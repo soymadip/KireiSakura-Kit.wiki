@@ -7,4 +7,10 @@ Other POSIX-compliant shells should work but are not officially supported. Howev
 
 ## 2. When will stable version be released?
 
-When all planned features for initial release will be completed. See [TODO](./TODO.md)
+When all planned features for [initial release][int_r] will be completed.
+
+
+
+
+<!----------- links ------------>
+[int_r]: https://github.com/soymadip/KireiSakura-Kit/wiki/TODO#for-initial-release
