@@ -1,7 +1,7 @@
 ## 1. Which shells are Supported?
 
 Officially `Bash` and `Zsh` is supported.<br>
-Other POSIX-compliant shells should work but are not officially supported. However, any fixes will be accepted.
+Other POSIX-compliant shells should work but are not officially tested. However, any fixes will be accepted.
 <br>
 
 ## 2. When will stable version be released?
